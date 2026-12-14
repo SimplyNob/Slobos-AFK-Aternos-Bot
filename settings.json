@@ -1,13 +1,13 @@
 {
-  "name": "NobBot247",
+  "name": "BagelPapcrGame",
   "bot-account": {
-    "username": "NobBot247",
+    "username": "BagelPapcrGame",
     "type": "offline"
   },
 
   "server": {
-    "ip": "NobWars.play.hosting",
-    "port": 7644,
+    "ip": "bagelsmp.com",
+    "port": 19132,
     "version": "1.21.1",
     "try-creative": false
   },
@@ -18,7 +18,7 @@
 
   "utils": {
     "auto-auth": {
-      "enabled": false
+      "enabled": true
     },
 
     "anti-afk": {
